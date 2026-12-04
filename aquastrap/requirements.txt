@@ -1,0 +1,3 @@
+# Runtime: Python 3.10+ and Tkinter.
+# Optional asset utility dependency; the app itself uses Tkinter PNG support.
+Pillow>=10.0
